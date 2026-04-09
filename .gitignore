@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Environment & keys
+.env
+.env.example
+*.json
+!package.json
+!tsconfig.json
+!Cargo.toml
+!Anchor.toml
+
+# Keypair files
+profi.json
+treas.json
+vault.json
+
+# Private source code
+backend/
+frontend/
+
+# Internal docs & prompts
+*.txt
+implementation_plan.md
+task.md
+walkthrough.md
+TEST_RESULTS.md
+
+# Build artifacts
+target/
+.next/
+dist/
+cache/
+artifacts/
+coverage/
+coverage.json
+
+# Scripts
+*.sh
+
+# Hardhat / TypeChain
+typechain/
+typechain-types/
+ignition/deployments/chain-31337
+
+# IDE & OS
+.wairi/
+.gemini/
+.vscode/
+.DS_Store
+Thumbs.db
